@@ -25,6 +25,19 @@
 
 2026 광운대학교 KW 해커톤 · 경영과컴퓨터 23조
 
+## 화면 미리보기
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/screens/owner-home.png" width="300" alt="사장님 홈 화면" /></td>
+    <td align="center"><img src="docs/images/screens/student-home.png" width="300" alt="학생 홈 화면" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>사장님 홈</b><br />맡길 일 찾기, 확인할 일, 올려 둔 가게 고민, 새 의뢰</td>
+    <td align="center"><b>학생 홈</b><br />맞는 일 찾기, 확인할 일, 새로 올라온 가게 고민, 새 제안</td>
+  </tr>
+</table>
+
 ## 개발 과정 및 상세 문서 모아보기 (노션 페이지 하단)
 | 구분 | 주소 |
 | --- | --- |
